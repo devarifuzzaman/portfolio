@@ -48,7 +48,7 @@ export default function Hero() {
             <span className="text-accent-text">&gt;</span> Now building: <Scramble key={i} text={roles[i]} className="text-heading font-semibold" duration={600} /><span className="caret" />
           </p>
           <p className="hero-fade mt-6 max-w-xl text-lg leading-relaxed">
-            I’m MD Arifuzzaman, a WordPress developer with 5+ years of experience building Websites,Theme Customization, WooCommerce and Shopify stores,Speed Optimization and technically sound SEO for clients around the world.
+            I’m MD Arifuzzaman, a WordPress developer with 6+ years of experience building Websites, Customizing Themes, creating WooCommerce and Shopify stores, Optimizing Speed, and delivering technically sound SEO for clients worldwide.
           </p>
           <div className="hero-fade mt-10 flex flex-wrap gap-3">
             <Magnetic><Link to="/contact" className="btn btn-primary">Start a project</Link></Magnetic>
