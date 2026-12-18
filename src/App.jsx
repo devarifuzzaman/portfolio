@@ -17,8 +17,10 @@ import WorkSingle from './pages/WorkSingle'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
 import Dashboard from './pages/Dashboard'
-import Analytics from './components/Analytics'
+import GAnalytics from './components/Analytics'
 import { useSite } from './lib/site'
+import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -73,7 +75,9 @@ export default function App() {
         </Routes>
       </motion.main>
       <Footer />
+      <GAnalytics />
       <Analytics />
+      <SpeedInsights />
     </>
   )
 }

@@ -73,6 +73,7 @@ export default function Contact() {
         </form>
         <div className="space-y-8 lg:pl-8" data-reveal>
           {profile.email && <div><p className="mono mb-2">Email</p><a className="font-display text-xl text-heading hover:text-accent-text" href={`mailto:${profile.email}`}>{profile.email}</a></div>}
+{profile.phone && <div><p className="mono mb-2">Phone</p><a className="font-display text-xl text-heading hover:text-accent-text" href={`tel:${profile.phone}`}>{profile.phone}</a></div>}
           {socials.length > 0 && <div><p className="mono mb-3">Find me on</p>
             <ul className="flex flex-wrap gap-2">{socials.map((s) => <li key={s.label}><a className="chip inline-block hover:border-accent-text hover:text-accent-text" href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a></li>)}</ul></div>}
           <p className="rounded-2xl border border-line bg-surface p-5 text-sm leading-relaxed">Working with a client or agency abroad? Remote collaboration across time zones is how I’ve worked for most of my career.</p>
